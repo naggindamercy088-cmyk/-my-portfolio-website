@@ -1,0 +1,266 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:white;
+    line-height: 1.3;
+}
+header{
+    background-color:rgb(2, 2, 59); 
+    padding: 25px 50px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h1{
+    font-size: 60px;
+    color:orange;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: bold;
+    font-weight: 400;
+
+}
+#home{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 10%;
+    height: 90vh;
+    background:   grey;
+    background-size:800px;
+    background-repeat: no-repeat;
+}
+
+
+#home h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+    color:rgb(2, 2, 59) ;
+}
+
+#home p{
+    color: rgb(2, 2, 59);
+}
+#home img{
+    display:flexbox;
+     height:500px;
+     width: 450px;
+     border-radius:70%;
+     object-fit:cover;
+     border:8px solid orange;
+}
+button{
+    background-color: orange;
+    color: rgb(12, 12, 12);
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background: #c2e5d1;
+}
+#about{
+    padding: 80px 70px;
+    background:#eeebe9;
+}
+#about h2{
+    font-size: 35px;
+    margin-bottom: 40px;
+    color:   orange;
+}
+#about p{
+    margin-bottom: 30px;
+   max-width: 1500px;
+   font-style: bold;
+   color: #01030a;
+}
+#skills{
+    padding: 70px 60px;
+    background:    rgb(3, 3, 46);
+}
+#skills h2{
+    margin-bottom: 40px;
+    color: white;
+
+}
+.skill-card p{
+    color:  rgb(3, 3, 46);
+}
+.skill-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+
+}
+.skill-card{
+    background: rgb(251, 253, 253);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+
+}
+.skill-card img{
+width: 150px;
+height: 150px;
+object-fit: contain;
+margin-bottom: 15px;
+}
+.skill-card h3{
+    margin-bottom: 10px;
+}
+
+#project{
+    padding: 80px 70px;
+    background: #f2f2f3; 
+    max-width: 1200px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+#project h2{
+    margin-bottom: 40px;
+    font-size: 32px;
+    color: orange; 
+    text-align: center;
+}
+
+
+.container{
+    color:rgb(211, 208, blue) ;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    justify-content: center;
+    gap: 25px;
+}
+
+
+.card{
+    background: rgb(3, 3, 46);
+
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.card img{
+    width:100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 3px solid white;
+}
+
+
+.card h3{
+    margin: 10px 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+.card p{
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #e0f2fe;
+}
+
+
+.card button{
+    background: rgb(241, 238, 238); 
+    color: #080808; 
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+
+.card button:hover{
+    background: #f59e0b; 
+    transform: scale(1.05);
+}
+#contact{
+    padding:70px 60px;
+    background:   rgb(3, 3, 46);
+}
+
+
+#contact h2{
+    
+    margin-bottom:20px;
+    color: orange;
+}
+
+
+#contact p{
+    margin-bottom:10px;
+    color: white;
+}
+#contact-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f59e0b;
+    
+}
+#contact img{
+    width: 20px;
+    height: 20px;
+    
+}
+
+
+form{
+    margin-top:20px;
+    max-width:400px;
+}
+
+form label{
+    color: black;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+
+textarea{
+    height:120px;
+}
+#about button{
+    background-color: #01030a;
+    color: #ccc;
+
+}
+
+
+footer{
+    text-align:center;
+    padding:10px;
+    background:  grey;
+    color: white;
+    margin-top:10px;
+}
